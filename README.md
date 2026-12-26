@@ -1,4 +1,4 @@
-# exp_4_characteristics_of_directional_coupler
+exp_4_characteristics_of_directional_coupler
 
 # Experiment 4 — Directional Coupler Characteristics
 
@@ -70,7 +70,8 @@ Directivity (dB) = P3-P4
 
 ## Observation
 
-*(Include your own calculation relevant to the experiment.)*
+<img width="1600" height="1340" alt="image" src="https://github.com/user-attachments/assets/b1ed916d-cf5c-446d-bcaf-1556fc0ee464" />
+
 
 
 ## Precautions
@@ -83,4 +84,5 @@ Directivity (dB) = P3-P4
 
 ## Conclusion
 
-*(Write your own.)*
+<img width="1600" height="656" alt="image" src="https://github.com/user-attachments/assets/255a4b9b-8636-4ee2-b82e-e33097fe842f" />
+
